@@ -1,11 +1,9 @@
-import { Button } from './components/General/Button/Button';
+ import { Sidebar } from './components/Layout/Sidebar/Sidebar';
 
 function App() {
   return (
-    <div>
-      <Button onClick={() => alert('Funcionou!')}>
-        Clique aqui
-      </Button>
+    <div style={{ display: 'flex' }}>
+      <Sidebar />
     </div>
   );
 }
