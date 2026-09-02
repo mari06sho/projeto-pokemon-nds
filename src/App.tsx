@@ -1,10 +1,11 @@
- import { Sidebar } from './components/Layout/Sidebar/Sidebar';
+import { MainLayout } from './components/Layout/MainLayout/MainLayout';
 
 function App() {
   return (
-    <div style={{ display: 'flex' }}>
-      <Sidebar />
-    </div>
+    <MainLayout>
+      <h1>Tarefas</h1>
+      <p>Página de gerenciamento das tarefas</p>
+    </MainLayout>
   );
 }
 
